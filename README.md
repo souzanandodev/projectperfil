@@ -6,6 +6,6 @@
 
 Este projeto, em desenvolvimento, em questão, tem o uso das seguintes linguagem/tecnologias:
 
-- HTML, CSS, JAVASCRIPT E BOOTSTRAP
+- HTML, CSS E PYTHON
 - GIT e GITHUB
 - VS CODE
